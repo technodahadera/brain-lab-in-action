@@ -1,0 +1,1579 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071425"><title>מעבדת המוח בפעולה | טכנודע</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#081321;--panel:#112338;--panel2:#152c43;--ink:#f0f7ff;--muted:#a9c2d6;--line:#29445e;--teal:#5af2d5;--blue:#6aa9ff;--gold:#ffd181;--danger:#ffb6a7;--radius:20px;font-family:Rubik,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#152f4e 0%,transparent 48%),var(--bg);color:var(--ink);min-height:100vh}a{color:var(--teal)}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button{cursor:pointer;border:0;min-height:44px;color:inherit}button:disabled{cursor:not-allowed;opacity:.45}button.primary{background:var(--teal);color:#072a2f;font-weight:700;padding:13px 22px;border-radius:13px}button.primary:hover{background:#8affeb}button.secondary{background:#19354e;border:1px solid #3d6481;padding:12px 18px;border-radius:13px;font-weight:600}button.secondary:hover{background:#244861}button.ghost{background:transparent;border:1px solid var(--line);border-radius:12px;padding:10px 14px}button.danger{color:var(--danger);border-color:#6f454d}button.small{font-size:.86rem;padding:9px 12px}.top{display:flex;align-items:center;gap:18px;padding:17px clamp(16px,4vw,56px);border-bottom:1px solid var(--line);background:#091522cc;position:sticky;top:0;z-index:10;backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);flex:1}.brand strong{display:block;font-size:1.04rem}.brand small{display:block;color:var(--muted);font-size:.75rem;margin-top:4px}.brain-mark{height:44px;width:44px;border-radius:14px;color:var(--teal);background:#18364d;display:grid;place-items:center;flex:none}.brain-mark svg{width:32px}.home-link{font-weight:600;text-decoration:none;color:var(--muted);font-size:.9rem}.status{display:inline-flex;align-items:center;gap:7px;font-size:.83rem;font-weight:500;color:var(--muted)}.dot{height:9px;width:9px;background:#8b9cad;border-radius:50%;flex:none}.status.live .dot{background:var(--teal);box-shadow:0 0 10px var(--teal)}.status.wait .dot{background:var(--gold)}.status.off .dot{background:var(--danger)}main{max-width:1320px;margin:auto;padding:34px clamp(16px,3vw,40px) 45px;min-height:75vh}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4.2vw,3.6rem);line-height:1.13;letter-spacing:-.025em}h2{font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.35}h3{font-size:1.12rem}p{line-height:1.75;color:var(--muted)}.eyebrow{color:var(--teal);font-size:.8rem;font-weight:700;letter-spacing:.03em;margin-bottom:12px}.muted{color:var(--muted)}.caption{font-size:.82rem;color:var(--muted)}.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px;padding:26px 0 40px}.hero h1 span{color:var(--teal)}.hero p{margin:16px 0 23px;font-size:1.08rem;max-width:580px}.brain-art{width:100%;max-height:360px;filter:drop-shadow(0 0 25px #2189d533)}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.panel{padding:clamp(16px,2.8vw,28px);border:1px solid var(--line);background:linear-gradient(140deg,#112338,#0d1c2d);border-radius:var(--radius)}.panel>h2,.panel>h3{margin-bottom:12px}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.station-card{border:1px solid var(--line);padding:17px;border-radius:17px;background:#102237;min-height:150px}.station-card .icon{font-size:1.9rem;display:block;margin-bottom:15px}.station-card h3{color:var(--accent);margin-bottom:6px}.station-card p{font-size:.8rem}.station-card b{font-size:.73rem;color:var(--muted);display:block;margin-bottom:7px}.section-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:24px 0 14px}.section-head>div{min-width:0}.pill{font-size:.77rem;color:var(--muted);border:1px solid var(--line);background:#12273b;border-radius:20px;padding:5px 10px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.narrow{max-width:600px;margin:20px auto}.form-stack{display:grid;gap:14px}.field{display:grid;gap:7px}.field label,.label{font-size:.88rem;font-weight:600;color:#d0e3f1}.field input,.field select,.field textarea{background:#09192b;border:1px solid #385571;border-radius:11px;min-height:46px;padding:11px 13px;color:var(--ink);width:100%;accent-color:var(--teal)}.field input[type=number]{direction:ltr;text-align:right}.field textarea{resize:vertical;min-height:80px}.field small{color:var(--muted);font-size:.76rem}.form-stack h2{margin-bottom:4px}.notice{border-right:4px solid #6aa9ff;background:#17324966;padding:12px 15px;border-radius:10px;color:#cce2f6;line-height:1.6;font-size:.9rem}.notice.warning{border-color:var(--gold);color:#ffe4b4;background:#5f4b212e}.notice.success{border-color:var(--teal);color:#c5ffed;background:#1a6e5230}.notice.error{border-color:var(--danger);color:var(--danger);background:#632a392f}.back{margin-top:10px;display:inline-flex}.teacher-top{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start}.teacher-top h1{font-size:clamp(1.8rem,3vw,2.8rem)}.room{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-top:20px}.room-code{font-size:clamp(1.9rem,4.5vw,3.1rem);font-weight:800;color:var(--teal);letter-spacing:.13em;direction:ltr;display:inline-block;margin:10px 0 6px}.qr{background:white;border-radius:12px;padding:9px;display:grid;place-items:center;min-height:145px;min-width:145px}.qr svg{display:block;width:150px;height:150px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.kpi{background:#122840;border:1px solid var(--line);border-radius:16px;padding:16px}.kpi strong{font-size:2rem;display:block;color:var(--teal);font-variant-numeric:tabular-nums}.kpi span{color:var(--muted);font-size:.85rem}.board-wrap{overflow:auto;border-radius:16px;border:1px solid var(--line)}.board{width:100%;border-collapse:collapse;min-width:890px;background:#0d1c2d;font-size:.88rem}.board th,.board td{padding:13px 11px;text-align:center;border-bottom:1px solid #263e54;white-space:nowrap}.board th{font-size:.76rem;color:#b5ccdf;background:#152c43}.board th:first-child,.board td:first-child{position:sticky;right:0;background:#152c43;z-index:1;text-align:right}.board td strong{font-weight:700}.board tr:last-child td{border-bottom:0}.seg{display:flex;gap:4px;justify-content:center;margin-bottom:4px}.seg i{height:8px;width:19px;border-radius:3px;background:#30485b}.seg i.on{background:var(--accent)}.seg i.done{box-shadow:0 0 7px var(--accent)}.cellstatus{font-size:.71rem;color:var(--muted)}.current-cell{background:#24445b77}.track{height:9px;background:#293f52;border-radius:9px;overflow:hidden}.track>span{display:block;height:100%;background:linear-gradient(90deg,#54a7ff,#5af2d5);border-radius:9px;transition:width .25s}.team-progress{min-width:75px}.team-progress b{font-size:.75rem;display:block;margin:5px 0}.teacher-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.teacher-info{display:grid;gap:10px;margin-top:18px}.details-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-top:12px}.detail-block{border:1px solid var(--line);padding:14px;border-radius:12px;background:#0e1e30}.detail-block dl{font-size:.82rem;margin:12px 0 0}.detail-block dt{color:var(--muted);margin:8px 0 4px}.detail-block dd{margin:0;overflow-wrap:anywhere}.student-shell{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;align-items:start}.sidebar{position:sticky;top:91px;display:grid;gap:12px}.sidebar .panel{padding:16px}.route-list{display:grid;gap:7px;margin-top:14px}.route-item{display:flex;gap:9px;align-items:center;padding:10px 9px;border-radius:12px;background:#12283e;border:1px solid transparent;min-height:54px;text-align:right;width:100%}.route-item.active{border-color:var(--accent);background:#19354c}.route-item:disabled{opacity:.55}.route-item .station-dot{width:31px;height:31px;border-radius:10px;background:#20374d;display:grid;place-items:center;font-size:1.15rem;flex:none}.route-item span:nth-child(2){flex:1;font-size:.8rem}.route-item small{font-size:.67rem;color:var(--muted);display:block;margin-top:4px}.route-item .tick{color:var(--teal);font-size:1.1rem}.station-top{margin-bottom:17px;display:flex;align-items:center;gap:12px}.station-icon{font-size:2rem;display:grid;place-items:center;background:#1b344e;border:1px solid var(--accent);border-radius:16px;min-width:65px;height:65px}.station-top h1{font-size:clamp(1.55rem,2.6vw,2.2rem);color:var(--accent)}.station-top p{font-size:.85rem}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 20px}.step{background:#1a3045;border-radius:10px;padding:10px;font-size:.8rem;border:1px solid transparent;min-height:44px;color:var(--muted);text-align:center}.step.on{background:#184e4b;border-color:#4dccb7;color:#c9fff1;font-weight:700}.step.completed{color:var(--teal)}.task{display:grid;gap:16px;min-height:300px}.task h2{font-size:1.45rem}.task h3{margin:6px 0}.task .intro{font-size:.94rem}.task ol{line-height:1.7;color:#d8e7f5;margin:0;padding-right:22px}.task ol li{margin-bottom:6px}.task-nav{display:flex;justify-content:space-between;gap:10px;margin-top:23px;border-top:1px solid var(--line);padding-top:17px;align-items:center}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.option-list{display:grid;gap:10px}.option{display:flex;align-items:center;gap:12px;text-align:right;background:#132a40;border:1px solid #365570;border-radius:12px;padding:14px;min-height:50px}.option:hover{background:#1f4157}.option.selected{border:2px solid var(--teal);background:#174641}.option.correct{border-color:var(--teal);background:#174b3b}.option.wrong{border-color:#ffab96;background:#572d3a}.option .circle{width:19px;height:19px;flex:none;border:1px solid #789bb5;border-radius:50%}.option.selected .circle,.option.correct .circle{background:var(--teal);box-shadow:inset 0 0 0 4px #174641}.experiment-box{background:#0a1726;border:1px solid #29455f;padding:16px;border-radius:14px;display:grid;gap:12px}.experiment-box h3{font-size:1rem;color:#e1efff}.illusion-svg{width:100%;max-height:245px;background:#f6f9fc;border-radius:12px;display:block}.stimuli{background:#f6f8fb;border-radius:14px;padding:20px 15px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center;color:#172a3a;font-weight:800;font-size:clamp(1.15rem,3vw,1.8rem)}.memory-grid{grid-template-columns:repeat(3,1fr);font-size:clamp(1.05rem,2.7vw,1.45rem)}.stimuli.hidden{min-height:155px;display:grid;place-items:center;color:#4d6275;font-size:1rem}.timer{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.timer strong{font-size:1.6rem;font-variant-numeric:tabular-nums;direction:ltr;min-width:105px;color:var(--teal)}.measure{display:grid;gap:8px;border:1px solid #2c465b;background:#102337;padding:14px;border-radius:12px}.measure h3{color:var(--accent);font-size:.94rem}.measure .field input{min-height:42px}.mirror-star{height:190px;width:100%;background:#f9fbff;border-radius:12px}.result{padding:13px;border-radius:12px;background:#0d2134;border:1px solid var(--line);color:#d8edf6;line-height:1.6;font-size:.9rem}.science{padding:17px;border:1px solid var(--accent);background:#13293e;border-radius:14px;line-height:1.7}.science h3{color:var(--accent);margin-bottom:8px}.science p{font-size:.91rem}.science strong{color:var(--ink)}.completion{max-width:800px;margin:15px auto;text-align:center;padding:28px}.completion .big{font-size:4.1rem;margin-bottom:12px}.completion p{margin:13px 0}.completion .actions{justify-content:center;margin-top:20px}footer{text-align:center;padding:20px 15px 30px;color:#819bb0;font-size:.8rem}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);max-width:min(92%,680px);background:#14374a;padding:14px 20px;border:1px solid #4baeb9;border-radius:14px;box-shadow:0 8px 30px #0006;z-index:40;display:none}#toast.show{display:block}.context-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.context-card{border:1px solid var(--line);padding:17px;text-align:center;background:#162e45;border-radius:15px}.context-card .emoji{font-size:3.2rem;margin-bottom:8px}.context-card p{font-size:.85rem}.print-only{display:none}@media(max-width:880px){.hero{grid-template-columns:1fr .65fr}.cards{grid-template-columns:repeat(3,1fr)}.student-shell{grid-template-columns:1fr}.sidebar{position:static}.route-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.route-item{padding:7px;flex-direction:column;align-items:center;text-align:center;gap:3px;min-height:72px}.route-item span:nth-child(2){font-size:.66rem}.route-item .station-dot{width:28px;height:28px}.route-item .tick{display:none}.sidebar .panel{padding:12px}.sidebar .caption{font-size:.7rem}.sidebar .track{margin-top:4px}.kpis{grid-template-columns:repeat(2,1fr)}}@media(max-width:580px){.top{padding:10px 12px;gap:9px}.brand strong{font-size:.84rem}.brand small{font-size:.64rem}.brain-mark{width:36px;height:36px}.brain-mark svg{width:27px}.home-link{font-size:.77rem}.status{font-size:.67rem;max-width:106px}.hero{display:flex;flex-direction:column-reverse;gap:0;padding:0 0 16px;align-items:start}.brain-art{max-height:180px}.hero h1{font-size:2.25rem}.hero p{font-size:.98rem}.cards{grid-template-columns:repeat(2,1fr)}.station-card{min-height:110px;padding:12px}.station-card .icon{font-size:1.5rem;margin-bottom:8px}.station-card h3{font-size:.9rem}.room{grid-template-columns:1fr;justify-items:center;text-align:center}.teacher-top{grid-template-columns:1fr}.teacher-top .actions{justify-content:flex-start}.room .actions{justify-content:center}.room-code{font-size:2rem}.kpi strong{font-size:1.55rem}.grid3{grid-template-columns:1fr}.grid2{gap:8px}.steps{gap:4px}.step{padding:8px 4px;font-size:.71rem}.station-top{gap:10px}.station-icon{min-width:48px;height:48px;font-size:1.5rem}.task-nav{align-items:stretch}.task-nav button{padding:11px;font-size:.85rem}.context-card{padding:12px}.field textarea{min-height:60px}main{padding-top:21px}.teacher-actions button{font-size:.78rem}.stimuli{gap:12px}.route-item small{font-size:.62rem}}@media print{body{background:white;color:#000}header,footer,main,#toast{display:none!important}.print-only{display:block;color:#000;background:#fff}.print-sheet{page-break-after:always;padding:10mm;direction:rtl}.print-sheet h2{margin-bottom:8mm}.print-sheet p{color:#111}.print-sheet:last-child{page-break-after:auto}}
+
+</style></head>
+<body><header class="top"><a class="brand" href="#home" aria-label="מסך הבית"><span class="brain-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M23 10c-6-6-14-1-14 5-6 2-7 10-2 14-2 7 5 13 11 10 2 3 5 2 5-1V10Zm2 0c6-6 14-1 14 5 6 2 7 10 2 14 2 7-5 13-11 10-2 3-5 2-5-1V10Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m11 17 5 4-3 7 7 2m17-13-5 4 3 7-7 2M24 13v25" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><circle cx="16" cy="21" r="2"/><circle cx="13" cy="28" r="2"/><circle cx="32" cy="21" r="2"/><circle cx="35" cy="28" r="2"/></g></svg></span><span><strong>מעבדת המוח בפעולה</strong><small>טכנודע · רפואה בכירים · מפגש 12</small></span></a><div id="topStatus" aria-live="polite"></div><a class="home-link" href="#home">בית</a></header>
+<main id="app" tabindex="-1"></main><div id="toast" role="status" aria-live="polite"></div><footer>טכנודע · חקר מבוסס ראיות · המוח פועל כרשת של אזורים</footer>
+<template id="brainArt"><svg class="brain-art" viewBox="0 0 550 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור סמלי של רשת אזורי מוח"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1e78ff"/><stop offset="1" stop-color="#5bf2da"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><circle cx="275" cy="195" r="154" fill="none" stroke="#1f4666" stroke-dasharray="3 8"/><circle cx="275" cy="195" r="180" fill="none" stroke="#164b67"/><path d="M269 77C232 30 156 42 131 94c-59-12-107 47-82 98-31 44 8 103 59 99 12 50 79 71 119 38 25 22 42 4 42-14V77Zm12 0c37-47 113-35 138 17 59-12 107 47 82 98 31 44-8 103-59 99-12 50-79 71-119 38-25 22-42 4-42-14V77Z" fill="#112b49" stroke="url(#bg)" stroke-width="4"/><g fill="none" stroke="#3ea9e8" stroke-width="2" opacity=".8"><path d="m100 144 62 24 37-74 70 41m-107 33 43 66-80 35m80-35 64 49m-54-168 54 20m90-41 25 65 66-10m-169-14 103 24-50 69 107 35m-160 20 53-55m-211 41 24-101 69 71"/><path d="M162 168 384 159M205 234l129-6M199 94l160 0" stroke="#5bf2da" stroke-dasharray="5 6"/></g><g fill="#62f5dd" filter="url(#glow)"><circle cx="162" cy="168" r="8"/><circle cx="384" cy="159" r="8"/><circle cx="205" cy="234" r="7"/><circle cx="334" cy="228" r="8"/></g><g fill="#ffca74" filter="url(#glow)"><circle cx="199" cy="94" r="7"/><circle cx="359" cy="94" r="7"/><circle cx="275" cy="135" r="9"/></g><g fill="#9dc5ff"><circle cx="100" cy="144" r="4"/><circle cx="125" cy="269" r="4"/><circle cx="450" cy="149" r="4"/><circle cx="441" cy="263" r="4"/><circle cx="275" cy="283" r="5"/></g></svg></template>
+
+<!--
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+==============================================================
+This product also include the following software:
+==============================================================
+
+ QRCode for JavaScript
+
+ Copyright (c) 2009 Kazuhiko Arase
+
+ URL: http://www.d-project.com/
+
+ Licensed under the MIT license:
+   http://www.opensource.org/licenses/mit-license.php
+
+ The word "QR Code" is registered trademark of 
+ DENSO WAVE INCORPORATED
+   http://www.denso-wave.com/qrcode/faqpatent-e.html
+
+Located in ./vendor/QRCode
+- project has been modified to work in Node and some refactoring was done for code cleanup
+
+-->
+<script>
+/* QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT. */
+(function(){const mods={"QR8bitByte":function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"QRBitBuffer":function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"QRErrorCorrectLevel":function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"QRMaskPattern":function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"QRMath":function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"QRMode":function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"QRPolynomial":function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"QRRSBlock":function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"QRUtil":function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"index":function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}};const cache={};function req(id){id=id.replace(/^\.\//,'').replace(/\.js$/,'');if(cache[id])return cache[id].exports;const m={exports:{}};cache[id]=m;mods[id](m,m.exports,req);return m.exports;}window.makeQR=function(value){const QR=req("index"),q=new QR(-1,req("QRErrorCorrectLevel").M);q.addData(value);q.make();let n=q.getModuleCount(),paths=[];for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))paths.push(`M${x+4} ${y+4}h1v1h-1z`);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+8} ${n+8}" shape-rendering="crispEdges" role="img" aria-label="QR"><rect width="100%" height="100%" fill="white"/><path d="${paths.join('')}" fill="#071425"/></svg>`;};})();
+</script>
+<script>
+'use strict';
+window.STATIONS=[
+ {id:'vision',letter:'א׳',icon:'👁️',title:'אשליות אופטיות',short:'ראייה',color:'#77c0ff',area:'האונה העורפית ורשתות הראייה',goal:'לגלות כיצד ההקשר משפיע על מה שהמוח רואה.',equipment:'סרגל, שני עפרונות ודף האשליה שהמורה הכין.',predict:'איזה קטע נראה ארוך יותר, לפני שתמדדו?',choices:['העליון','התחתון','שניהם נראים שווים'],intro:'הביטו בשני הקטעים. כל אחד יגבש השערה לפני שתשוו ביניכם. אל תמדדו עדיין.',quiz:'אם במדידה שני הקטעים שווים, אבל אחד מהם נראה ארוך יותר, מה ניתן להסיק?',answers:['האורך האמיתי משתנה לפי כיוון החצים.','ההקשר החזותי יכול להשפיע על תפיסת האורך.','העיניים של כל מי שרואה אשליה אינן תקינות.'],correct:1,science:'אשליית מילר־לייר מדגימה שאורך פיזיקלי ותפיסת אורך אינם בהכרח זהים. האונה העורפית משתתפת בעיבוד ראייה לצד רשתות נוספות. לא כל אדם חווה את האשליה באותה מידה.',limit:'איננו מודדים פעילות מוחית, ולא ניתן לאבחן ראייה לפי ההתנסות.'},
+ {id:'stroop',letter:'ב׳',icon:'🎨',title:'מבחן סטרופ',short:'קשב',color:'#ffcb77',area:'קליפת המוח הקדם־מצחית ורשתות בקרה',goal:'לבדוק מה קורה כשמשמעות המילה וצבע הדיו מתנגשים.',equipment:'טאבלט להצגת הכרטיסים, מדידת זמן ותיעוד. אפשר להשתמש גם בכרטיסים מודפסים.',predict:'באיזה כרטיס ייתכן שיהיה קשה יותר לומר את צבע הדיו?',choices:['כרטיס תואם','כרטיס סותר','לא יהיה הבדל'],intro:'אחד אומר את צבעי הדיו, השני מודד זמן וסופר טעויות. לאחר מכן החליפו תפקידים. לא קוראים את המילים!',quiz:'מדוע אמירת צבע הדיו בכרטיס הסותר עלולה להיות איטית יותר?',answers:['נדרשת בקרה על תגובת הקריאה האוטומטית.','צבע הדיו משתנה בזמן הקריאה.','רק האונה העורפית פועלת בזמן המשימה.'],correct:0,science:'מבחן סטרופ מדגים תחרות בין תגובה אוטומטית של קריאה לבין המשימה לומר את צבע הדיו. קליפת המוח הקדם־מצחית ורשתות קשב ובקרה משתתפות יחד עם אזורים חזותיים ולשוניים.',limit:'סדר המשימות, תרגול והבדלים בקריאה ובצבעים משפיעים על התוצאות. זו אינה בדיקה אבחונית.'},
+ {id:'memory',letter:'ג׳',icon:'🧩',title:'מה נשאר בזיכרון?',short:'זיכרון',color:'#c6a4ff',area:'ההיפוקמפוס ורשתות הזיכרון',goal:'לבדוק האם ארגון מילים לפי קטגוריות מסייע לזכירה.',equipment:'טאבלט, שני דפי כתיבה ועפרונות. הטיימר מוצג במערכת.',predict:'איזו רשימה עשויה להיות קלה יותר לזכירה?',choices:['רשימה מעורבבת','רשימה מאורגנת בקבוצות','לא יהיה הבדל'],intro:'צפו בכל רשימה במשך 20 שניות, ואז כתבו על דף במשך 30 שניות את המילים שאתם זוכרים. אל תצלמו ואל תעיינו ברשימה בזמן השחזור.',quiz:'איזה הסבר מתאים אם הצלחתם לזכור יותר מילים ברשימה המאורגנת?',answers:['המוח שומר מילים רק באזור יחיד.','מספר המילים ברשימה המאורגנת היה גדול יותר.','ארגון לפי משמעות עשוי לסייע בקידוד ובשליפה.'],correct:2,science:'ההיפוקמפוס משתתף ביצירת זיכרונות חדשים ובהקשר; קליפת המוח ורשתות נוספות מעורבות. ארגון וסמנטיקה עשויים לסייע בקידוד ובשליפה.',limit:'הרשימות שונות במילותיהן. גם סדר ותרגול משפיעים; אין זו בדיקה קלינית של הזיכרון.'},
+ {id:'mirror',letter:'ד׳',icon:'✍️',title:'היד רואה במראה',short:'תנועה',color:'#63f2c7',area:'המוח הקטן ורשתות תחושתיות־מוטוריות',goal:'לחקור כיצד משוב חזותי ותרגול משפיעים על התנועה.',equipment:'מראת אקריליק יציבה (ללא זכוכית), מחיצה, שלושה דפי כוכב ועיפרון לכל תלמיד.',predict:'מתי לדעתכם יהיה קשה יותר לעקוב אחר המסלול?',choices:['במבט ישיר','במבט במראה בלבד','לא יהיה הבדל'],intro:'ציירו במסלול הכוכב תוך מדידת זמן ומספר חריגות. בצעו במבט ישיר, במראה בלבד ואז חזרו במראה. אין צורך למהר.',quiz:'מדוע אפשר להשתפר בציור במראה לאחר תרגול?',answers:['המוח יכול להתאים תנועה למשוב חזותי וללמוד מתיקון שגיאות.','המראה משנה את כיוון שרירי היד לצמיתות.','המוח הקטן פועל לבדו, ללא מידע חזותי.'],correct:0,science:'המוח הקטן תורם לתיאום תנועה, לתיקון שגיאות וללמידה מוטורית. קליפת המוח המוטורית, הראייה והאזורים התחושתיים פועלים איתו כרשת.',limit:'התוצאה מושפעת מניסיון, סדר המשימות ודיוק. אין להסיק ממנה על תקינות המוח הקטן.'},
+ {id:'smell',letter:'ה׳',icon:'🌿',title:'ריח, הקשר וזיכרון',short:'הקשר',color:'#ffa6a0',area:'מערכת הריח ורשתות הזיכרון והרגש',goal:'לחקור כיצד גירוי חושי והקשר מעוררים אסוציאציות.',equipment:'כרטיסי תמונה. ריח עדין רק אם המורה אישר והכין מראש ובהתאם לכללי הבטיחות.',predict:'האם אותו גירוי עשוי לעורר אסוציאציה שונה כשמשנים את ההקשר?',choices:['כן','לא','לא בטוחים'],intro:'בחרו חלופה עם תמונות או, רק באישור המורה, התנסות בריח עדין ממרחק. אין חובה לשתף זיכרונות אישיים. אין לגעת, לטעום או להריח מקרוב.',quiz:'מדוע אנשים שונים עשויים לקשר אותו ריח לזיכרונות שונים?',answers:['ריחות מעבירים זיכרונות זהים לכל האנשים.','אסוציאציות תלויות בניסיון ובהקשר, ומעורבות בהן רשתות ריח, רגש וזיכרון.','כל הזיכרונות נמצאים רק באף.'],correct:1,science:'למערכת הריח קשרים עם אזורים המשתתפים בזיכרון וברגש, ובהם האמיגדלה ואזורים הקשורים להיפוקמפוס. פירוש גירוי משתנה לפי ההקשר והניסיון.',limit:'חלופת התמונות מדגימה הקשר וזיכרון, אך אינה בדיקת חוש הריח. אין למדוד עוצמת רגש או לבקש מידע אישי.'}
+];
+window.CARDS={words:['אדום','כחול','ירוק','צהוב','ירוק','אדום','צהוב','כחול','צהוב','ירוק','כחול','אדום'],conflict:['כחול','ירוק','צהוב','אדום','אדום','כחול','ירוק','צהוב','כחול','צהוב','אדום','ירוק'],colors:{'אדום':'#bd1830','כחול':'#0648bd','ירוק':'#087438','צהוב':'#997000'},memoryA:['כיסא','תפוח','חולצה','שולחן','אגס','כובע','ארון','בננה','גרב'],memoryB:['מיטה','מדף','ספה','ענב','שזיף','אבטיח','מעיל','צעיף','כפפה']};
+
+</script>
+<script>
+'use strict';
+const S=window.STATIONS,C=window.CARDS,app=document.querySelector('#app'),statusEl=document.querySelector('#topStatus');
+const steps=['השערה','התנסות ומדידה','ממצאים','מסקנה מדעית'];
+const VERSION='brain-lab-v1-', alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const read=(key,fallback=null)=>{try{return JSON.parse(localStorage.getItem(VERSION+key))??fallback}catch{return fallback}};
+const save=(key,val)=>{try{localStorage.setItem(VERSION+key,JSON.stringify(val));return true}catch{return false}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const codeGen=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>alphabet[n%alphabet.length]).join('');
+const idGen=()=>codeGen()+codeGen();const now=()=>Date.now(); const clone=x=>JSON.parse(JSON.stringify(x));
+const cleanCode=x=>String(x??'').toUpperCase().replace(/[^A-Z0-9-]/g,'');
+const validCode=x=>/^(D-)?[A-HJ-NP-Z2-9]{8}$/.test(x);const isDemo=x=>x?.startsWith('D-');
+const safeNum=(x,min=0,max=99999)=>x!==''&&x!=null&&Number.isFinite(Number(x))&&Number(x)>=min&&Number(x)<=max;
+let mode='home',teacher=null,student=null,net=null,netState='off',netMsg='',activeStation=null,activeStep=0,selectedTeam=null,timerTicker=null,toastTimer=null,linkGen=0,lastRender=0;
+const stKey=(room,g)=>`student-${room}-${g}`;
+const progress=t=>S.reduce((n,s)=>n+Math.min(4,Math.max(0,Number(t.records?.[s.id]?.done)||0)),0);
+const route=g=>S.map((_,i)=>S[(i+Number(g)-1)%S.length]);
+const getCurrent=t=>route(t.group).find(s=>(t.records?.[s.id]?.done??0)<4)?.id??'complete';
+const normalize=(v,max=250)=>String(v??'').slice(0,max);
+function notify(msg){let t=document.querySelector('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3800)}
+function setStatus(kind,msg){netState=kind;netMsg=msg;statusEl.innerHTML=msg?`<span class="status ${kind}"><i class="dot"></i>${esc(msg)}</span>`:'';if(mode==='student')updateStudentStatus();if(mode==='teacher')renderBoard()}
+function updateStudentStatus(){const p=document.querySelector('#studentSync');if(p){p.textContent=netState==='live'?'ההתקדמות נשלחת למסך המורה':netMsg||'ממתינים לחיבור למורה';p.className='notice '+(netState==='live'?'success':'warning')}}
+function navigate(hash){if(location.hash===hash)routePage();else location.hash=hash}
+function joinURL(room){const u=new URL(location.href);u.hash='join='+encodeURIComponent(room);return u.href}
+function currentRec(){return student.records[activeStation]}
+function persistStudent(send=true){if(!student)return;student.updated=now();save(stKey(student.room,student.group),student);if(send&&net?.send)net.send({type:'state',room:student.room,student:clone(student)})}
+function persistTeacher(){if(teacher)save('teacher-'+teacher.room,teacher)}
+function makeTeacher(room){return {room,teams:{},created:now(),expected:5,closed:false}}
+function makeStudent(room,group){return {room,group:Number(group),id:idGen(),records:Object.fromEntries(S.map(s=>[s.id,{done:0,fields:{},quiz:null,attempts:0}])),updated:now()}}
+function field(key,label,type='text',opts={}){let v=currentRec()?.fields[key]??'';let input=type==='select'?`<select id="f_${key}" data-field="${key}"><option value="">בחרו...</option>${opts.options.map(o=>`<option ${v===o?'selected':''} value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`:type==='textarea'?`<textarea id="f_${key}" maxlength="220" data-field="${key}" placeholder="${esc(opts.placeholder??'ללא שמות או פרטים אישיים')}">${esc(v)}</textarea>`:`<input id="f_${key}" data-field="${key}" type="${type}" ${type==='number'?`min="${opts.min??0}" max="${opts.max??999}" step="${opts.step??'any'}" inputmode="decimal"`:'maxlength="220"'} value="${esc(v)}" placeholder="${esc(opts.placeholder??'')}">`;return `<div class="field"><label for="f_${key}">${label}</label>${input}${opts.help?`<small>${opts.help}</small>`:''}</div>`}
+function options(key,arr){let v=currentRec()?.fields[key];return `<div class="option-list" role="group">${arr.map((o,i)=>`<button class="option ${v===o?'selected':''}" data-choose="${key}" data-value="${esc(o)}" aria-pressed="${v===o}"><i class="circle"></i><span>${esc(o)}</span></button>`).join('')}</div>`}
+function banner(s){return `<div class="science" style="--accent:${s.color}"><h3>🧠 ${s.area}</h3><p>${s.science}</p><p><strong>מגבלת החקר:</strong> ${s.limit}</p></div>`}
+function illusion(overlay=false){return `<svg class="illusion-svg" viewBox="0 0 420 200" role="img" aria-label="שני קטעים אופקיים עם ראשי חץ הפוכים"><g stroke="#172a3a" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M110 58H310 M110 58l-28-26 M110 58l-28 26 M310 58l28-26 M310 58l28 26"/><path d="M110 142H310 M110 142l28-26 M110 142l28 26 M310 142l-28-26 M310 142l-28 26"/></g>${overlay?'<path d="M110 20V180M310 20V180" stroke="#067d71" stroke-dasharray="6 5" stroke-width="2"/><path d="M110 100H310" stroke="#067d71" stroke-width="3"/>':''}<g font-size="13" fill="#33485a"><text x="390" y="63" text-anchor="middle">א</text><text x="390" y="147" text-anchor="middle">ב</text></g></svg>`}
+function star(){let points=Array.from({length:10},(_,i)=>{let a=(i*Math.PI/5)-Math.PI/2,r=i%2?43:85;return `${150+Math.cos(a)*r},${100+Math.sin(a)*r}`}).join(' ');return `<svg class="mirror-star" viewBox="0 0 300 200" role="img" aria-label="מסלול כוכב להדפסה"><polygon points="${points}" fill="none" stroke="#1c344b" stroke-width="15" stroke-linejoin="round"/><polygon points="${points}" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><circle cx="150" cy="15" r="4" fill="#2c7c7c"/></svg>`}
+function card(which){const words=C.words;return `<div class="stimuli" dir="rtl" aria-label="כרטיס סטרופ">${words.map((w,i)=>`<span style="color:${C.colors[which==='A'?w:C.conflict[i]]}">${w}</span>`).join('')}</div>`}
+function secs(ms){return (Math.max(0,ms)/1000).toFixed(1)}
+function timerBlock(prefix,title){let f=currentRec().fields;let running=!!f[prefix+'Start'];return `<div class="measure"><h3>${title}</h3><div class="timer"><strong data-stopwatch="${prefix}">${running?secs(now()-f[prefix+'Start']):esc(f[prefix+'Time']??'0.0')} שנ׳</strong><button class="secondary small" data-timer="${prefix}" data-action="${running?'stop':'start'}">${running?'עצור ושמור':'התחל מדידה'}</button></div><div class="grid2">${field(prefix+'Time','זמן (שניות)','number',{min:0,max:3600,step:.1})}${field(prefix+'Errors','מספר טעויות / חריגות','number',{min:0,max:999,step:1})}</div><button class="ghost small" data-error="${prefix}">+ הוספת טעות / חריגה</button></div>`}
+function memoryBlock(which){const f=currentRec().fields;let phase=f['mem'+which+'Phase']??'ready';let deadline=f['mem'+which+'End']??0, list=which==='A'?C.memoryA:C.memoryB;const html=phase==='show'?`<div class="stimuli memory-grid">${list.map(w=>`<span>${w}</span>`).join('')}</div>`:phase==='recall'?`<div class="stimuli hidden">כעת כתבו על דף את המילים שאתם זוכרים, בלי להסתכל.</div>`:phase==='done'?`<div class="stimuli memory-grid">${list.map(w=>`<span>${w}</span>`).join('')}</div>`:`<div class="stimuli hidden">הרשימה תופיע לאחר לחיצה על התחלה.</div>`;return `<div class="experiment-box"><h3>כרטיס ${which==='A'?'א׳ – מעורבב':'ב׳ – מקובץ'}</h3>${html}<div class="timer">${['show','recall'].includes(phase)?`<strong data-countdown="${which}">${Math.max(0,Math.ceil((deadline-now())/1000))} שנ׳</strong><span class="caption">${phase==='show'?'זמן צפייה':'זמן שחזור'}</span>`:`<button class="secondary small" data-memory="${which}">${phase==='done'?'בצעו מחדש':'התחלת צפייה – 20 שנ׳'}</button>`}</div>${phase==='done'?field('mem'+which+'Count','כמה מילים נכונות נזכרו? (0–9)','number',{min:0,max:9,step:1}):''}</div>`}
+function resultSummary(s){const f=currentRec().fields;switch(s.id){case'vision':return `מדידה: עליון ${esc(f.topLen)} | תחתון ${esc(f.bottomLen)} (${esc(f.measureUnit)})`;case'stroop':return `כרטיס תואם: ${esc(f.stATime)} שנ׳, ${esc(f.stAErrors)} טעויות | כרטיס סותר: ${esc(f.stBTime)} שנ׳, ${esc(f.stBErrors)} טעויות`;case'memory':return `רשימה מעורבבת: ${esc(f.memACount)} מילים | רשימה מקובצת: ${esc(f.memBCount)} מילים`;case'mirror':return `מבט ישיר: ${esc(f.miDTime)} שנ׳, ${esc(f.miDErrors)} חריגות | מראה: ${esc(f.miMTime)} שנ׳, ${esc(f.miMErrors)} חריגות | חזרה במראה: ${esc(f.miRTime)} שנ׳, ${esc(f.miRErrors)} חריגות`;case'smell':return `חלופה: ${esc(f.smellMode)} | שינוי בהקשר: ${esc(f.changed)} | תיאור: ${esc(f.association)}`;default:return ''}}
+function experiment(s){const f=currentRec().fields;switch(s.id){
+case'vision':return `<p class="intro">מדדו את שני הקטעים בדף הפיזי בעזרת סרגל. אם אין דף, אפשר להציג קווי השוואה בתרשים הדיגיטלי ולמדוד בסרגל מסך / ביחידות מסך, לא בסנטימטרים פיזיים.</p>${illusion(f.overlay===true)}<button class="secondary small" data-overlay> ${f.overlay?'הסתר קווי השוואה':'הצג קווי השוואה'}</button><div class="grid2">${field('measureUnit','יחידות המדידה','select',{options:['ס״מ בדף מודפס','יחידות מסך']})}${field('afterCover','מה קרה כשכיסינו את ראשי החצים?','select',{options:['נראו שווים','עדיין נראו שונים','לא ביצענו']})}${field('topLen','אורך הקטע העליון','number',{min:0,max:10000})}${field('bottomLen','אורך הקטע התחתון','number',{min:0,max:10000})}</div><div class="notice">תרשים המסך: שני הקטעים באורך זהה של 200 יחידות SVG; גודל ההדפסה תלוי בהגדרות המדפסת. אם בוחרים מדידה במסך, השתמשו ב־200 יחידות לכל קטע לאחר אימות קווי ההשוואה.</div>`;
+case'stroop':{const order=student.group%2===0?['B','A']:['A','B'];return `<p>הציגו כרטיס אחד בכל פעם. המבצע אומר את צבע הדיו; המודד מפעיל את השעון, סופר טעויות ועוצר בסיום. לאחר מכן החליפו תפקידים לתרגול נוסף. תעדו זוג מדידות אחד בתנאים דומים.</p><div class="notice">סדר הקבוצה: ${order.map(x=>x==='A'?'כרטיס א׳ (תואם)':'כרטיס ב׳ (סותר)').join(' ← ')}. תלמיד עם קושי בהבחנת צבע או בקריאה יכול לתצפת ולתעד מדידות של חבר, ללא השוואת יכולת אישית.</div>${order.map(x=>`<div class="experiment-box"><h3>כרטיס ${x==='A'?'א׳ – תואם':'ב׳ – סותר'}</h3><button class="ghost small" data-stroop="${x}">${f['stShow'+x]?'הסתר כרטיס':'הצג כרטיס'}</button>${f['stShow'+x]?card(x):'<div class="stimuli hidden">הכרטיס מוסתר עד תחילת המשימה</div>'}${timerBlock('st'+x,'תוצאות הכרטיס')}</div>`).join('')}`}
+case'memory':{const order=student.group%2===0?['B','A']:['A','B'];return `<p>צפו ברשימה 20 שניות. עם סיום הצפייה הרשימה תוסתר אוטומטית למשך 30 שניות. כתבו מילים על דף; לאחר מכן הרשימה תיחשף ותספרו מילים נכונות בלבד. אין להתחיל את הכרטיס הבא לפני סיום הקודם.</p><div class="notice">סדר הקבוצה: ${order.map(x=>x==='A'?'א׳ – מעורבב':'ב׳ – מקובץ').join(' ← ')}</div>${order.map(memoryBlock).join('')}`}
+case'mirror':{const order=student.group%2===0?['M','D','R']:['D','M','R'];let names={D:'מבט ישיר',M:'מבט במראה בלבד',R:'חזרה במראה'};return `<p>הניחו את המראה האקרילית והמחיצה כך שהיד והדף נראים רק במראה. עקבו בעיפרון אחרי המסלול. מדדו את הזמן וספרו כל יציאה מהמסלול. בצעו לפי הסדר של הקבוצה; אין צורך למהר.</p>${star()}<div class="notice">התרשים הוא המחשה. השתמשו בשלושה דפים מודפסים זהים ובמראה האמיתית. אפשר גם לתעד תצפית במקום לבצע בעצמכם.</div>${order.map(k=>timerBlock('mi'+k,names[k])).join('')}`}
+case'smell':return `<div class="notice warning">השתמשו בתמונות כברירת מחדל. ריחות מותרים רק באישור המורה ובהתאם לכללי האלרגיות והבטיחות; אין שימוש באגוזים, אבקות או חומרים מגרים ואין טעימה, מגע או הרחה מקרוב.</div>${field('smellMode','בחרו את סוג ההתנסות','select',{options:['תמונות ותיאור הקשר','ריח עדין שאושר מראש על ידי המורה']})}<div class="context-cards"><div class="context-card"><div class="emoji">🌲</div><h3>תמונה א׳: יער</h3><p>עצים, טיול, טבע.</p></div><div class="context-card"><div class="emoji">📚</div><h3>תמונה ב׳: ספרייה</h3><p>ספרים, שקט, למידה.</p></div></div><p>בחרו תמונה אחת או גירוי שאושר. חשבו על אסוציאציה כללית; אחר כך תארו הקשר אחר לאותו גירוי (למשל, יער בטיול יום לעומת יער בציור או סרט). אל תשתפו זיכרונות אישיים. האם ההקשר שינה את האסוציאציה?</p>${field('association','קטגוריית אסוציאציה כללית','select',{options:['מקום','חפץ','פעילות','תחושה כללית','לא נוצרה אסוציאציה','אחר (בלי פרטים אישיים)']})}${field('changed','האם שינוי ההקשר השפיע?','select',{options:['כן','לא','לא בטוחים']})}`;
+}}
+function stepBody(s,step){let rec=currentRec(),f=rec.fields;switch(step){case 0:return `<h2>מה לדעתכם יקרה?</h2><p>${s.intro}</p>${s.id==='vision'?illusion(false):''}<div class="notice"><strong>ציוד:</strong> ${s.equipment}</div><h3>${s.predict}</h3>${options('prediction',s.choices)}${s.id==='vision'?field('prediction2','השערת חבר/ה נוספת (לפני דיון)','select',{options:s.choices}):''}<p class="caption">חלקו תפקידים: מבצע/ת, מודד/ת ומתעד/ת. החליפו תפקידים בין המשימות.</p>`;
+case 1:return `<h2>בצעו את ההתנסות</h2>${experiment(s)}`;
+case 2:return `<h2>מה גיליתם?</h2><div class="result"><strong>התוצאות שתיעדתם</strong><br>${resultSummary(s)}</div>${field('observation','תארו ממצא: מה השתנה או לא השתנה?','textarea',{placeholder:'למשל: זמן המדידה היה ארוך יותר בכרטיס הסותר'})}${field('hypothesisMatch','האם הממצא התאים להשערה?','select',{options:['כן','חלקית','לא','לא ניתן לקבוע']})}${field('limitation','מה עשוי להשפיע על התוצאה חוץ מהגורם שנבדק?','textarea',{placeholder:'למשל: סדר המשימות, ניסיון קודם או דיוק המדידה'})}<p class="caption">תארו תוצאות קבוצתיות בלבד, ללא שמות או מידע אישי.</p>`;
+case 3:return `<h2>האתגר המדעי</h2><p>${s.quiz}</p><div class="option-list">${s.answers.map((a,i)=>`<button class="option ${rec.quiz===i?(i===s.correct?'correct':'wrong'):''}" data-quiz="${i}" aria-pressed="${rec.quiz===i}"><i class="circle"></i><span>${esc(a)}</span></button>`).join('')}</div>${rec.quiz===s.correct?`<div class="notice success">תשובה נכונה! חיברתם בין ממצא לתפקוד מוחי.</div>${banner(s)}<p>הצביעו בדגם המוח או בתמונת החתך על האזור הרלוונטי. זכרו שגם אזורים אחרים משתתפים בפעולה.</p>`:rec.quiz!=null?'<div class="notice warning">נסו שוב: חפשו הסבר שמתאים לממצאים, ולא טענה על אזור אחד שפועל לבדו.</div>':''}`;}}
+function canFinish(s,step){let f=currentRec().fields;if(step===0)return !!f.prediction;if(step===2)return f.observation?.trim().length>2&&!!f.hypothesisMatch&&f.limitation?.trim().length>2;if(step===3)return currentRec().quiz===s.correct;switch(s.id){case'vision':return !!f.measureUnit&&safeNum(f.topLen,0,10000)&&safeNum(f.bottomLen,0,10000)&&!!f.afterCover;case'stroop':return ['stA','stB'].every(k=>!f[k+'Start']&&safeNum(f[k+'Time'],0,3600)&&safeNum(f[k+'Errors'],0,999));case'memory':return ['A','B'].every(k=>f['mem'+k+'Phase']==='done'&&safeNum(f['mem'+k+'Count'],0,9));case'mirror':return ['miD','miM','miR'].every(k=>!f[k+'Start']&&safeNum(f[k+'Time'],0,3600)&&safeNum(f[k+'Errors'],0,999));case'smell':return !!f.smellMode&&!!f.association&&!!f.changed;default:return false}}
+function renderHome(){mode='home';stopNet();setStatus('off','');let saved=read('lastTeacher'),last=read('lastStudent');app.innerHTML=`<div class="hero"><div><div class="eyebrow">מעבדת חקר אינטראקטיבית · מפגש 12</div><h1>מוח אחד.<br><span>חמש תחנות.</span><br>אלפי קשרים.</h1><p>צאו למסע מחקרי בעקבות הראייה, הקשב, הזיכרון, התנועה וההקשר. מבצעים ניסויים אמיתיים, מתעדים ממצאים ומגלים כיצד רשתות המוח פועלות יחד.</p><div class="actions"><button class="primary" id="joinHome">כניסת קבוצות חוקרים ←</button><button class="secondary" id="teacherHome">מסך מורה ▣</button></div>${saved?'<button id="resumeTeacher" class="ghost small back">חזרה לחדר המורה האחרון</button>':''}${last?'<button id="resumeStudent" class="ghost small back">חזרה לקבוצה שלי</button>':''}</div>${document.querySelector('#brainArt').innerHTML}</div><div class="section-head"><h2>חמש תחנות החקר</h2><span class="pill">4 שלבים בכל תחנה</span></div><div class="cards">${S.map(s=>`<div class="station-card" style="--accent:${s.color}"><span class="icon">${s.icon}</span><b>תחנה ${s.letter}</b><h3>${s.title}</h3><p>${s.goal}</p></div>`).join('')}</div><div class="notice" style="margin-top:24px">המערכת מלווה התנסויות מעשיות לפי מערך השיעור. התוצאות אינן בדיקות רפואיות. השתמשו במספרי קבוצות בלבד – אין צורך בחשבון תלמיד.</div>`;document.querySelector('#joinHome').onclick=()=>navigate('#join');document.querySelector('#teacherHome').onclick=()=>navigate('#teacher');if(saved)document.querySelector('#resumeTeacher').onclick=()=>navigate('#teacher='+saved);if(last)document.querySelector('#resumeStudent').onclick=()=>navigate('#student='+last.room+':'+last.group)}
+function renderJoin(prefill=''){mode='join';stopNet();setStatus('off','');app.innerHTML=`<section class="panel narrow form-stack"><div class="eyebrow">כניסת קבוצות</div><h2>הצטרפו למעבדת המוח</h2><p>סרקו את הקוד שעל הלוח או הזינו את קוד החדר שקיבלתם מהמורה. כל קבוצה משתמשת בטאבלט אחד.</p><form id="joinForm" class="form-stack"><div class="field"><label for="roomCode">קוד חדר</label><input id="roomCode" type="text" dir="ltr" autocomplete="off" maxlength="10" placeholder="ABCD2345" value="${esc(prefill)}" required></div><div class="field"><label for="groupNum">מספר הקבוצה</label><select id="groupNum" required><option value="">בחרו מספר...</option>${Array.from({length:20},(_,i)=>`<option value="${i+1}">קבוצה ${i+1} · מתחילה בתחנה ${S[i%5].letter}</option>`).join('')}</select><small>השתמשו במספר שקבע המורה. אין להזין שמות.</small></div><button type="submit" class="primary">התחלת החקר ←</button></form><div class="notice" id="joinNote">אם החיבור מתעכב, אפשר להמשיך לחקור. הנתונים נשמרים בדפדפן ונשלחים שוב כשחיבור המורה מתחדש.</div><a href="#home">חזרה למסך הבית</a></section>`;document.querySelector('#joinForm').onsubmit=e=>{e.preventDefault();let room=cleanCode(document.querySelector('#roomCode').value),g=Number(document.querySelector('#groupNum').value);if(!validCode(room)){notify('קוד החדר אינו תקין. בדקו את הקוד שעל הלוח.');return}navigate('#student='+room+':'+g)}}
+function renderTeacherSetup(){mode='teacher-setup';stopNet();setStatus('off','');let saved=read('lastTeacher');app.innerHTML=`<section class="panel narrow form-stack"><div class="eyebrow">מסך מורה</div><h2>פתחו חדר חקר חדש</h2><p>על הלוח יוצגו קוד הצטרפות ו־QR, מספר הקבוצות המחוברות וההתקדמות בכל תחנה. פתחו חדר אחד בלבד לכל כיתה והשאירו את המסך פתוח.</p><div class="field"><label for="expected">מספר קבוצות מתוכנן</label><input id="expected" type="number" min="1" max="20" step="1" value="5"></div><button class="primary" id="newLive">פתיחת חדר חי</button>${saved?'<button class="secondary" id="resume">המשך חדר קודם</button>':''}<button class="ghost" id="newDemo">הדגמה מקומית (שתי לשוניות באותו דפדפן)</button><div class="notice">חדר חי דורש אינטרנט וגישה לשירות האיתות PeerJS. אם הרשת חוסמת WebRTC, הקבוצות ימשיכו במצב מקומי ותוצג הודעת חיבור. ההדגמה המקומית אינה סנכרון בין מכשירים.</div><a href="#home">חזרה למסך הבית</a></section>`;function create(demo){let expected=Number(document.querySelector('#expected').value);if(!Number.isInteger(expected)||expected<1||expected>20){notify('בחרו בין 1 ל־20 קבוצות');return}let room=(demo?'D-':'')+codeGen();teacher=makeTeacher(room);teacher.expected=expected;persistTeacher();save('lastTeacher',room);navigate('#teacher='+room)}document.querySelector('#newLive').onclick=()=>create(false);document.querySelector('#newDemo').onclick=()=>create(true);if(saved)document.querySelector('#resume').onclick=()=>navigate('#teacher='+saved)}
+function renderTeacher(){if(!teacher)return;mode='teacher';app.innerHTML=`<div class="teacher-top"><div><div class="eyebrow">מסך מורה · לוח התקדמות</div><h1>מעבדת המוח בפעולה</h1><p>קבוצות עצמאיות · 5 תחנות · 20 שלבי חקר</p></div><div class="actions"><button class="secondary small" id="fullScreen">מסך מלא ⛶</button><button class="ghost small" id="printPrep">הדפסת דפי עזר</button></div></div><section class="panel room"><div><p class="eyebrow">הצטרפות לחדר ${isDemo(teacher.room)?'· הדגמה מקומית':''}</p><p>סרקו את הקוד או הזינו קוד באתר:</p><strong class="room-code">${esc(teacher.room)}</strong><div class="actions"><button class="secondary small" id="copyJoin">העתקת קישור</button><button class="ghost small" id="openJoin">פתיחת מסך תלמיד</button></div><p id="teacherConnection" class="caption" style="margin-top:9px"></p></div><div id="qrCode" class="qr"></div></section><div id="kpis" class="kpis"></div><div class="section-head"><div><h2>לוח ההתקדמות</h2><p class="caption">כל תא כולל 4 שלבים: השערה, התנסות, ממצאים ומסקנה.</p></div><span class="pill" id="boardState"></span></div><div id="board" class="board-wrap"></div><div class="teacher-actions"><button class="secondary small" id="csv">ייצוא תוצאות CSV</button><button class="ghost small" id="json">גיבוי תוצאות JSON</button><button class="ghost small" id="retryNet">חיבור מחדש</button><button class="ghost small danger" id="newRoom">סגירת חדר ופתיחת חדש</button></div><div id="details"></div><div class="teacher-info"><div class="notice">מסך ההקרנה מציג מספרי קבוצות והתקדמות, לא דירוג יכולות. לחיצה על קבוצה תפתח פירוט תוצאות; מומלץ להציג פירוט רק לצוות ולא מול הכיתה. לא נאספים שמות.</div><div class="notice ${isDemo(teacher.room)?'warning':''}">${isDemo(teacher.room)?'מצב הדגמה: הסנכרון פועל רק בלשוניות באותו דפדפן. אין להשתמש בקוד הזה בטאבלטים נפרדים.':'מסך המורה הוא מארח החדר. השאירו אותו פתוח. לאחר ניתוק קצר, הקבוצות ישלחו את המצב השמור מחדש. יש לבדוק את החיבור ברשת הטכנודע לפני שיעור.'}</div></div>`;try{document.querySelector('#qrCode').innerHTML=makeQR(joinURL(teacher.room))}catch{document.querySelector('#qrCode').innerHTML='<span style="color:#092039">העתיקו את הקישור</span>'}document.querySelector('#copyJoin').onclick=async()=>{try{await navigator.clipboard.writeText(joinURL(teacher.room));notify('קישור הצטרפות הועתק')}catch{prompt('העתיקו את הקישור:',joinURL(teacher.room))}};document.querySelector('#openJoin').onclick=()=>window.open(joinURL(teacher.room),'_blank','noopener');document.querySelector('#fullScreen').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen?.();else document.documentElement.requestFullscreen?.().catch(()=>notify('הדפדפן אינו מאפשר מסך מלא'))};document.querySelector('#printPrep').onclick=printPrep;document.querySelector('#csv').onclick=exportCSV;document.querySelector('#json').onclick=()=>download('brain-lab-'+teacher.room+'.json',JSON.stringify(teacher,null,2),'application/json');document.querySelector('#retryNet').onclick=()=>startTeacherNet();document.querySelector('#newRoom').onclick=()=>{if(confirm('לסגור את החדר הנוכחי? הנתונים יישארו בדפדפן.')){teacher.closed=true;persistTeacher();stopNet();navigate('#teacher')}};renderBoard()}
+function renderBoard(){if(mode!=='teacher'||!teacher||!document.querySelector('#board'))return;let all=Object.values(teacher.teams).sort((a,b)=>a.group-b.group),live=all.filter(t=>now()-t.seen<25000).length,complete=all.filter(t=>progress(t)===20).length,done=all.reduce((n,t)=>n+progress(t),0);let total=Math.max(teacher.expected,all.length)*20;document.querySelector('#kpis').innerHTML=[[all.length,'קבוצות שהצטרפו'],[live,'מחוברות לאחרונה'],[complete,'סיימו את כל התחנות'],[Math.round(done/total*100)+'%','התקדמות כיתתית']].map(([v,l])=>`<div class="kpi"><strong>${v}</strong><span>${l}</span></div>`).join('');document.querySelector('#teacherConnection').textContent=netMsg;document.querySelector('#boardState').textContent=netState==='live'?'● '+(isDemo(teacher.room)?'הדגמה מחוברת':'חדר פתוח'):'● '+(netMsg||'ממתינים לחיבור');let groups=Array.from({length:teacher.expected},(_,i)=>i+1);for(let t of all)if(!groups.includes(t.group))groups.push(t.group);groups.sort((a,b)=>a-b);document.querySelector('#board').innerHTML=`<table class="board"><thead><tr><th>קבוצה</th>${S.map(s=>`<th>${s.icon} ${s.short}</th>`).join('')}<th>התקדמות כוללת</th><th>חיבור</th></tr></thead><tbody>${groups.map(g=>{let t=all.find(x=>x.group===g),cnt=t?progress(t):0,cur=t?getCurrent(t):null;return `<tr><td><button class="ghost small" data-team="${g}" ${t?'':'disabled'}>קבוצה ${g}</button></td>${S.map(s=>{let n=t?.records?.[s.id]?.done??0;return `<td class="${cur===s.id?'current-cell':''}" style="--accent:${s.color}"><div class="seg" aria-label="${n} מתוך 4">${Array.from({length:4},(_,i)=>`<i class="${i<n?'on':''} ${n===4?'done':''}"></i>`).join('')}</div><span class="cellstatus">${n===4?'✓ הושלם':cur===s.id?steps[n]:n?`${n}/4`:'ממתין'}</span></td>`}).join('')}<td class="team-progress"><div class="track"><span style="width:${cnt/20*100}%"></span></div><b>${cnt}/20</b></td><td><span class="status ${t&&now()-t.seen<25000?'live':'off'}"><i class="dot"></i>${!t?'טרם הצטרפה':now()-t.seen<25000?'פעילה':'מנותקת'}</span></td></tr>`}).join('')}</tbody></table>`;document.querySelectorAll('[data-team]').forEach(b=>b.onclick=()=>{selectedTeam=Number(b.dataset.team);renderDetails()});if(selectedTeam)renderDetails()}
+const LABELS={prediction:'השערה',prediction2:'השערה נוספת',topLen:'אורך עליון',bottomLen:'אורך תחתון',measureUnit:'יחידות',afterCover:'לאחר כיסוי',stATime:'סטרופ תואם – זמן',stAErrors:'סטרופ תואם – טעויות',stBTime:'סטרופ סותר – זמן',stBErrors:'סטרופ סותר – טעויות',memACount:'זכירה מעורבבת',memBCount:'זכירה מקובצת',miDTime:'מבט ישיר – זמן',miDErrors:'מבט ישיר – חריגות',miMTime:'מראה – זמן',miMErrors:'מראה – חריגות',miRTime:'חזרה במראה – זמן',miRErrors:'חזרה במראה – חריגות',smellMode:'סוג התנסות',association:'קטגוריית אסוציאציה',changed:'השינוי בהקשר',observation:'ממצא',hypothesisMatch:'התאמה להשערה',limitation:'מגבלה'};
+function renderDetails(){const el=document.querySelector('#details');if(!el)return;const t=Object.values(teacher.teams).find(t=>t.group===selectedTeam);if(!t){el.innerHTML='';return}el.innerHTML=`<section class="panel"><div class="section-head" style="margin-top:0"><h2>פירוט קבוצה ${t.group}</h2><button class="ghost small" id="closeDetails">סגור</button></div><p class="caption">למורה בלבד · ${progress(t)} מתוך 20 שלבים</p><div class="details-grid">${S.map(s=>{const r=t.records?.[s.id];return `<div class="detail-block"><h3 style="color:${s.color}">${s.icon} ${s.title}</h3><span class="pill">${r?.done??0}/4</span><dl>${Object.entries(r?.fields??{}).filter(([k,v])=>LABELS[k]&&v!==''&&v!=null).map(([k,v])=>`<dt>${LABELS[k]}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`}).join('')}</div></section>`;document.querySelector('#closeDetails').onclick=()=>{selectedTeam=null;el.innerHTML=''}}
+function download(name,txt,type){const url=URL.createObjectURL(new Blob([txt],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function csvCell(v){let s=String(v??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
+function exportCSV(){let rows=[['קבוצה','תחנה','שלבים שהושלמו',...Object.values(LABELS),'תשובה נכונה']];for(const t of Object.values(teacher.teams).sort((a,b)=>a.group-b.group)){for(const s of S){const r=t.records[s.id];rows.push([t.group,s.title,r?.done??0,...Object.keys(LABELS).map(k=>r?.fields?.[k]??''),r?.quiz===s.correct?'כן':r?.quiz!=null?'לא':''])}}download(`brain-lab-${teacher.room}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8')}
+function printPrep(){let el=document.querySelector('#printArea');if(!el){el=document.createElement('div');el.id='printArea';el.className='print-only';document.body.append(el)}el.innerHTML=`<div class="print-sheet"><h2>תחנה א׳ – אשליית מילר־לייר</h2><p>מדדו את הקטעים בעזרת סרגל. ודאו בהכנה שהאורך הפיזי של כל קטע הוא 8 ס״מ (הדפסה 100%).</p><svg xmlns="http://www.w3.org/2000/svg" width="168mm" height="100mm" viewBox="0 0 168 100"><g stroke="#000" stroke-width=".7" stroke-linecap="round" fill="none"><path d="M44 25H124 M44 25l-12-12 M44 25l-12 12 M124 25l12-12 M124 25l12 12 M44 75H124 M44 75l12-12 M44 75l12 12 M124 75l-12-12 M124 75l-12 12"/></g></svg></div><div class="print-sheet"><h2>תחנה ד׳ – מסלול כוכב</h2><p>הדפיסו שלושה עותקים זהים לכל תלמיד. עקבו בעיפרון בתוך המסלול. אין להרים את העיפרון, אלא אם נדרש לפי הנחיית המורה.</p><div style="width:160mm">${star().replace('class="mirror-star"','width="600" height="400"')}</div></div>`;window.print()}
+function renderStudent(){if(!student)return;mode='student';const cur=getCurrent(student);const s=S.find(x=>x.id===activeStation);if(!s||activeStation==='complete'){renderComplete();return}let r=currentRec(),total=progress(student);let order=route(student.group);app.innerHTML=`<div class="student-shell"><aside class="sidebar"><div class="panel"><div class="eyebrow">קבוצה ${student.group}</div><h3>מסלול החקר שלכם</h3><p class="caption">${total} מתוך 20 שלבים · ${Math.round(total/20*100)}%</p><div class="track" style="margin-top:10px"><span style="width:${total/20*100}%"></span></div><div class="route-list">${order.map(st=>{let n=student.records[st.id].done;return `<button class="route-item ${activeStation===st.id?'active':''}" style="--accent:${st.color}" data-route="${st.id}" ${st.id===cur||n===4?'':'disabled'}><span class="station-dot">${st.icon}</span><span>${st.short}<small>${n===4?'הושלם':n+'/4'}</small></span><span class="tick">${n===4?'✓':''}</span></button>`}).join('')}</div></div><div id="studentSync" class="notice"></div><button class="ghost small" id="studentRetry">חיבור מחדש למורה</button></aside><section class="panel" style="--accent:${s.color}"><div class="station-top"><div class="station-icon">${s.icon}</div><div><div class="eyebrow">תחנה ${s.letter} · ${order.indexOf(s)+1} מתוך 5</div><h1>${s.title}</h1><p>${s.goal}</p></div></div><div class="steps">${steps.map((label,i)=>`<button class="step ${i===activeStep?'on':''} ${i<r.done?'completed':''}" data-step="${i}" ${i<=r.done?'':'disabled'} aria-current="${i===activeStep?'step':'false'}">${i<r.done?'✓ ':`${i+1}. `}${label}</button>`).join('')}</div><div class="task">${stepBody(s,activeStep)}</div><div class="task-nav"><button class="ghost" id="prevStep" ${activeStep===0?'disabled':''}>→ הקודם</button><div class="actions"><span id="validation" class="caption"></span><button class="primary" id="nextStep">${activeStep===3?(r.done===4?'חזרה למסלול':'סיום התחנה ←'):'לשלב הבא ←'}</button></div></div></section></div>`;updateStudentStatus();document.querySelector('#studentRetry').onclick=startStudentNet;document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>{activeStation=b.dataset.route;activeStep=Math.min(student.records[activeStation].done,3);renderStudent()});document.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{activeStep=Number(b.dataset.step);renderStudent()});document.querySelector('#prevStep').onclick=()=>{activeStep=Math.max(0,activeStep-1);renderStudent()};document.querySelector('#nextStep').onclick=()=>{if(!canFinish(s,activeStep)){notify(activeStep===3?'בחרו את ההסבר המדעי הנכון כדי להמשיך.':'השלימו את כל השדות הנדרשים בשלב זה.');document.querySelector('#validation').textContent='נשארו פרטים להשלמה';return}r.done=Math.max(r.done,activeStep+1);persistStudent();if(activeStep===3){activeStation=getCurrent(student);activeStep=activeStation==='complete'?0:Math.min(student.records[activeStation].done,3);notify('כל הכבוד! התחנה הושלמה.')}else activeStep++;renderStudent();window.scrollTo({top:0,behavior:'smooth'})};bindTask(s);updateNext();startTicker()}
+function updateNext(){if(mode!=='student'||!student||!currentRec())return;const next=document.querySelector('#nextStep');if(!next)return;const s=S.find(s=>s.id===activeStation);next.setAttribute('aria-disabled',String(!canFinish(s,activeStep)));if(canFinish(s,activeStep)){const v=document.querySelector('#validation');if(v)v.textContent=''}}
+function changeField(k,v,rerender=false){let r=currentRec();r.fields[k]=v;if(r.done>activeStep){r.done=activeStep; if(activeStep<3)r.quiz=null;}persistStudent();if(rerender)renderStudent();else updateNext()}
+function bindTask(s){document.querySelectorAll('[data-field]').forEach(el=>{el.addEventListener(el.tagName==='SELECT'?'change':'input',()=>changeField(el.dataset.field,el.value))});document.querySelectorAll('[data-choose]').forEach(b=>b.onclick=()=>changeField(b.dataset.choose,b.dataset.value,true));document.querySelectorAll('[data-quiz]').forEach(b=>b.onclick=()=>{let r=currentRec();r.quiz=Number(b.dataset.quiz);r.attempts=(r.attempts||0)+1;if(r.quiz!==s.correct&&r.done===4)r.done=3;persistStudent();renderStudent()});document.querySelectorAll('[data-overlay]').forEach(b=>b.onclick=()=>changeField('overlay',!currentRec().fields.overlay,true));document.querySelectorAll('[data-stroop]').forEach(b=>b.onclick=()=>{let k='stShow'+b.dataset.stroop;changeField(k,!currentRec().fields[k],true)});document.querySelectorAll('[data-timer]').forEach(b=>b.onclick=()=>{let f=currentRec().fields,k=b.dataset.timer;if(b.dataset.action==='start'){if(Object.keys(f).some(x=>x.endsWith('Start')&&f[x])){notify('סיימו את המדידה הפעילה לפני שתתחילו מדידה נוספת.');return}f[k+'Start']=now();f[k+'Errors']='0';if(k.startsWith('st'))f['stShow'+k.slice(-1)]=true}else{f[k+'Time']=secs(now()-f[k+'Start']);delete f[k+'Start'];if(k.startsWith('st'))f['stShow'+k.slice(-1)]=false}if(currentRec().done>1){currentRec().done=1;currentRec().quiz=null}persistStudent();renderStudent()});document.querySelectorAll('[data-error]').forEach(b=>b.onclick=()=>changeField(b.dataset.error+'Errors',String((Number(currentRec().fields[b.dataset.error+'Errors'])||0)+1),true));document.querySelectorAll('[data-memory]').forEach(b=>b.onclick=()=>{const f=currentRec().fields,k=b.dataset.memory,other=k==='A'?'B':'A';if(['show','recall'].includes(f['mem'+other+'Phase'])){notify('סיימו את הכרטיס הראשון לפני התחלת הכרטיס הבא.');return}let first=student.group%2===0?'B':'A';if(k!==first&&f['mem'+first+'Phase']!=='done'){notify('התחילו בכרטיס הראשון של הקבוצה.');return}f['mem'+k+'Phase']='show';f['mem'+k+'End']=now()+20000;delete f['mem'+k+'Count'];if(currentRec().done>1){currentRec().done=1;currentRec().quiz=null}persistStudent();renderStudent()})}
+function startTicker(){clearInterval(timerTicker);timerTicker=setInterval(()=>{if(mode!=='student'||!student||!currentRec())return;const f=currentRec().fields;document.querySelectorAll('[data-stopwatch]').forEach(e=>{const k=e.dataset.stopwatch;if(f[k+'Start'])e.textContent=secs(now()-f[k+'Start'])+' שנ׳'});if(activeStation==='memory'){let changed=false;for(let k of ['A','B']){let ph=f['mem'+k+'Phase'],end=f['mem'+k+'End'];if(ph==='show'&&now()>=end){f['mem'+k+'Phase']='recall';f['mem'+k+'End']=end+30000;changed=true;ph='recall';end+=30000}if(ph==='recall'&&now()>=end){f['mem'+k+'Phase']='done';delete f['mem'+k+'End'];changed=true}}if(changed){persistStudent();renderStudent();return}document.querySelectorAll('[data-countdown]').forEach(e=>{e.textContent=Math.max(0,Math.ceil((f['mem'+e.dataset.countdown+'End']-now())/1000))+' שנ׳'})}},200)}
+function renderComplete(){mode='student';clearInterval(timerTicker);app.innerHTML=`<section class="panel completion"><div class="big">🧠✨</div><div class="eyebrow">קבוצה ${student.group} · 20 מתוך 20 שלבים</div><h1>חמש תחנות, מוח אחד!</h1><p>חקרתם ראייה, קשב, זיכרון, תנועה והקשר. הממצאים שלכם מדגימים שמערכת העצבים פועלת כרשת משותפת, ולא כאוסף אזורים מבודדים.</p><div class="notice" id="studentSync"></div><div class="science" style="--accent:#5af2d5;margin-top:18px;text-align:right"><h3>שאלת סיכום לקראת הדיון בכיתה</h3><p>בחרו תחנה אחת: מה שינינו? מה מדדנו או צפינו? אילו מבנים מוחיים עשויים להשתתף ומה עדיין איננו יודעים?</p></div><div class="actions">${S.map(s=>`<button class="secondary small" data-review="${s.id}">${s.icon} ${s.short}</button>`).join('')}<button class="ghost small" id="saveResults">שמירת התוצאות</button><button class="ghost small" id="studentRetry">חיבור מחדש</button></div></section>`;updateStudentStatus();document.querySelectorAll('[data-review]').forEach(b=>b.onclick=()=>{activeStation=b.dataset.review;activeStep=3;renderStudent()});document.querySelector('#saveResults').onclick=()=>download(`brain-lab-team-${student.group}.json`,JSON.stringify(student,null,2),'application/json');document.querySelector('#studentRetry').onclick=startStudentNet;persistStudent()}
+function stopNet(){linkGen++;if(net){try{net.close?.()}catch{}net=null}clearInterval(timerTicker);netState='off';netMsg=''}
+let peerPromise=null;
+function loadPeer(){if(window.Peer)return Promise.resolve(window.Peer);if(peerPromise)return peerPromise;peerPromise=new Promise((resolve,reject)=>{let sources=['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js','https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js'],i=0;function next(){if(i>=sources.length){reject(new Error('שירות החיבור לא נטען'));return}let el=document.createElement('script');let settled=false;const finish=ok=>{if(settled)return;settled=true;clearTimeout(timeout);if(ok&&window.Peer)resolve(window.Peer);else{el.remove();next()}};el.src=sources[i++];el.async=true;el.onload=()=>finish(true);el.onerror=()=>finish(false);let timeout=setTimeout(()=>finish(false),11000);document.head.append(el)}next()}).catch(e=>{peerPromise=null;throw e});return peerPromise}
+function makePeer(P,id){const opt={debug:0,secure:true,host:'0.peerjs.com',port:443,path:'/',config:{iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:stun1.l.google.com:19302'}]}};return id?new P(id,opt):new P(opt)}
+function hostId(room){return 'technoda-brainlab-v1-'+room.toLowerCase()}
+function sanitizeStudent(msg){let t=msg?.student;if(msg?.type!=='state'||msg.room!==teacher.room||!t||t.room!==teacher.room||!Number.isInteger(t.group)||t.group<1||t.group>20||!/^[A-HJ-NP-Z2-9]{16}$/.test(t.id)||!t.records||typeof t.records!=='object')return null;let r={};for(let s of S){const rec=t.records[s.id];let fields={};for(let [k,v] of Object.entries(rec?.fields??{})){if(!Object.hasOwn(LABELS,k))continue;if(typeof v==='string'||typeof v==='number')fields[k]=normalize(v,220)}let d=Math.min(4,Math.max(0,Math.floor(Number(rec?.done)||0)));let quiz=Number.isInteger(rec?.quiz)&&rec.quiz>=0&&rec.quiz<s.answers.length?rec.quiz:null;if(d===4&&quiz!==s.correct)d=3;r[s.id]={done:d,fields,quiz,attempts:Math.min(99,Math.max(0,Number(rec?.attempts)||0))}}return {room:t.room,id:t.id,group:t.group,records:r,seen:now(),updated:Number(t.updated)||now()}}
+function teacherReceive(msg,reply){if(teacher.closed)return;let t=sanitizeStudent(msg);if(!t)return;let old=teacher.teams[t.group];if(old&&old.id!==t.id){reply({type:'reject',reason:'מספר הקבוצה כבר בשימוש. חזרו למסך הבית ובחרו מספר אחר.',target:t.id});return}if(!old||t.updated>=old.updated)teacher.teams[t.group]=t;else old.seen=now();persistTeacher();reply({type:'ack',target:t.id,at:t.updated});renderBoard()}
+function startTeacherNet(){if(!teacher||teacher.closed)return;stopNet();let g=linkGen,room=teacher.room,closed=false,peers=[],interval=setInterval(()=>renderBoard(),5000);net={close(){closed=true;clearInterval(interval);for(const p of peers)try{p.close?.()}catch{} }};setStatus('wait','פותחים חדר…');if(isDemo(room)){try{let bc=new BroadcastChannel(VERSION+room);peers.push(bc);bc.onmessage=e=>teacherReceive(e.data,m=>bc.postMessage(m));setStatus('live','חדר הדגמה פתוח')}catch{setStatus('off','הדפדפן אינו תומך בהדגמה מקומית')}return}loadPeer().then(P=>{if(closed||g!==linkGen)return;let p=makePeer(P,hostId(room));peers.push({close:()=>p.destroy()});p.on('open',()=>{if(!closed)setStatus('live','חדר פתוח · ממתינים לקבוצות')});p.on('connection',c=>{if(closed)return c.close();peers.push(c);c.on('data',m=>{if(!closed)teacherReceive(m,reply=>{if(c.open)c.send(reply)})});c.on('error',()=>{});c.on('close',()=>renderBoard())});p.on('disconnected',()=>{if(closed)return;setStatus('wait','האינטרנט נותק · מנסים להתחבר');setTimeout(()=>{if(!closed&&p.disconnected&&!p.destroyed)try{p.reconnect()}catch{}},2000)});p.on('error',e=>{if(closed)return;setStatus('off',e.type==='unavailable-id'?'החדר פתוח כבר במסך אחר':'חיבור החדר לא זמין · נסו שוב')})}).catch(()=>{if(!closed)setStatus('off','שירות החיבור לא נטען · נסו שוב')})}
+function startStudentNet(){if(!student)return;stopNet();let g=linkGen,room=student.room,closed=false,lastAck=0,heartbeat=null,peer=null,conn=null,retry=null,bc=null;let n={send(){sendState()},close(){closed=true;clearInterval(heartbeat);clearTimeout(retry);try{bc?.close()}catch{}try{conn?.close()}catch{}try{peer?.destroy()}catch{}}};net=n;function message(m){if(closed||m?.target!==student.id)return;if(m.type==='ack'){lastAck=now();setStatus('live','מחובר למורה')}else if(m.type==='reject'){setStatus('off',m.reason);notify(m.reason);clearInterval(heartbeat);clearTimeout(retry);try{conn?.close()}catch{}}}function payload(){return {type:'state',room,student:clone(student)}}function sendState(){if(closed)return;try{if(bc)bc.postMessage(payload());else if(conn?.open)conn.send(payload())}catch{}}function monitor(){if(closed)return;if(!lastAck||now()-lastAck>18000){setStatus('wait','ההתקדמות נשמרת במכשיר · ממתינים למורה')}sendState()}setStatus('wait','מתחברים למורה…');if(isDemo(room)){try{bc=new BroadcastChannel(VERSION+room);bc.onmessage=e=>message(e.data);sendState();heartbeat=setInterval(monitor,4000)}catch{setStatus('off','חיבור מקומי לא זמין')}startTicker();return}function schedule(){if(closed)return;clearTimeout(retry);retry=setTimeout(connect,3500)}function connect(){if(closed||!peer||peer.destroyed||!peer.open)return;try{if(conn){let old=conn;conn=null;old.close()}let c=peer.connect(hostId(room),{reliable:true,serialization:'json'});conn=c;c.on('open',()=>{if(conn===c&&!closed)sendState()});c.on('data',message);c.on('close',()=>{if(conn===c){conn=null;if(!closed){setStatus('wait','החיבור למורה נותק · נשמר במכשיר');schedule()}}});c.on('error',()=>{if(conn===c){conn=null;schedule()}});clearTimeout(retry);retry=setTimeout(()=>{if(!closed&&conn===c&&!c.open)connect()},13000)}catch{schedule()}}loadPeer().then(P=>{if(closed||g!==linkGen)return;peer=makePeer(P);peer.on('open',connect);peer.on('disconnected',()=>{if(closed)return;setStatus('wait','החיבור נותק · מנסים שוב');setTimeout(()=>{if(!closed&&peer.disconnected&&!peer.destroyed)try{peer.reconnect()}catch{}},2200)});peer.on('error',e=>{if(closed)return;if(e.type==='peer-unavailable')schedule();else{setStatus('off','חיבור חי אינו זמין · הנתונים נשמרים');if(!peer.destroyed)schedule()}});heartbeat=setInterval(monitor,4000)}).catch(()=>{if(!closed)setStatus('off','שירות החיבור לא נטען · אפשר להמשיך מקומית')});startTicker()}
+function routePage(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('teacher=')){let room=cleanCode(h.slice(8));if(!validCode(room)){navigate('#teacher');return}let t=read('teacher-'+room);if(!t||t.closed){navigate('#teacher');return}teacher=t;selectedTeam=null;save('lastTeacher',room);renderTeacher();startTeacherNet()}else if(h==='teacher')renderTeacherSetup();else if(h.startsWith('student=')){const [room0,g0]=h.slice(8).split(':');let room=cleanCode(room0),g=Number(g0);if(!validCode(room)||!Number.isInteger(g)||g<1||g>20){navigate('#join');return}student=read(stKey(room,g))??makeStudent(room,g);save('lastStudent',{room,group:g});activeStation=getCurrent(student);activeStep=activeStation==='complete'?0:Math.min(student.records[activeStation].done,3);renderStudent();startStudentNet();persistStudent()}else if(h==='join'||h.startsWith('join='))renderJoin(h.includes('=')?cleanCode(h.slice(5)):'');else renderHome()}
+window.addEventListener('hashchange',routePage);window.addEventListener('online',()=>{if(mode==='teacher')startTeacherNet();else if(mode==='student')startStudentNet()});window.addEventListener('beforeunload',()=>{if(mode==='student'&&student)persistStudent(false);else if(mode==='teacher')persistTeacher()});routePage();
+
+</script>
+</body></html>
